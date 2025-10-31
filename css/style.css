@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.fundo {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: url('../img/image.png') no-repeat bottom center;
+    background-size: cover;
+}
+
+.mario {
+    position: absolute;
+    bottom: 130px;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    background: url('../img/mario.png') no-repeat;
+    background-size: 400px 80px;
+    animation: walk 0.6s steps(5) infinite, move 4s linear infinite;
+}
+
+@keyframes walk {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: -400px 0;
+    }
+}
+
+@keyframes move {
+    0% {
+        left: 0;
+    }
+
+    100% {
+        left: calc(100vw - 400px);
+    }
+}
